@@ -16,3 +16,4 @@ jobs:
         with:
           show-original: true
           original-label: Original README.md
+          santa-hat: small
