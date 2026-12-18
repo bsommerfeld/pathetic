@@ -1,3 +1,13 @@
+<picture>
+  <source media="(max-width: 640px)" srcset=".github/readme-snow/mobile.svg">
+  <img src=".github/readme-snow/desktop.svg" width="100%" alt="README with animated snowfall">
+</picture>
+
+<details>
+<summary>Original README.md</summary>
+
+<!-- readme-snow:source -->
+
 # Pathetic 🥀
 
 **The pathfinding library that's too good for this pathetic world.**
@@ -169,3 +179,7 @@ Issues, PRs, death threats → right here: https://github.com/bsommerfeld/pathet
 Add `Powered by [Pathetic](https://github.com/bsommerfeld/pathetic)` to your project's page to show dominance.
 
 </div>
+
+<!-- readme-snow:end -->
+
+</details>
